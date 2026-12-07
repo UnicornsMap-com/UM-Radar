@@ -102,15 +102,15 @@
         }
       ],
       "sources": [
-        "https://www.businessnews.com.au/Person/David-Assia",
-        "https://theorg.com/org/beprofit/org-chart/david-assia",
         "https://www.prnewswire.com/il/news-releases/iangels-ventures-raises-55-5m-eur47m-for-first-institutional-fund-anchored-by-the-european-investment-fund-bringing-total-aum-to-over-300m-eur255m--832743975.html",
-        "https://startupintros.com/people/david-assia",
-        "https://en.globes.co.il/en/article-iangels-allows-small-start-up-investments-1000917030"
+        "https://en.globes.co.il/en/article-iangels-allows-small-start-up-investments-1000917030",
+        "https://people.equilar.com/bio/person/david-assia-yeda-research--development-co-ltd/28118551",
+        "https://event.iangels.co/investorday"
       ],
       "x402Price": 9.99,
       "affiliateCode": "RN982CZZ-BNKR",
-      "status": "present"
+      "status": "present",
+      "verifiedAt": "2026-12-07"
     },
     "ronen-assia": {
       "type": "person",
@@ -188,14 +188,16 @@
         }
       ],
       "sources": [
-        "https://team8.vc/team/ronen-assia",
+        "https://explore.team8.vc/team/ronen-assia",
         "https://fxnewsgroup.com/forex-news/executives/etoro-co-founder-partners-in-new-team8-fintech-fund",
         "https://app.dealroom.co/news/feed/riskified-appoints-etoro-co-founder-ronen-assia-to-board-of-directors",
-        "https://www.timesofisrael.com/israeli-founded-etoro-debuts-on-nasdaq-at-4-3-billion-valuation-in-long-awaited-ipo"
+        "https://nocamels.com/2020/09/team8-fintech-venture-launch-israel",
+        "https://medium.com/authority-magazine/ronen-assia-of-team8-on-the-future-of-money-and-banking-e470490eeaa1"
       ],
       "x402Price": 9.99,
       "affiliateCode": "RN982CZZ-BNKR",
-      "status": "present"
+      "status": "present",
+      "verifiedAt": "2026-12-07"
     },
     "mor-assia": {
       "type": "person",
@@ -251,15 +253,15 @@
         }
       ],
       "sources": [
-        "https://www.prnewswire.com/il/news-releases/iangels-ventures-raises-55-5m-eur47m-for-first-institutional-fund-anchored-by-the-european-investment-fund-bringing-total-aum-to-over-300m-eur255m--832743975.html",
-        "https://event.iangels.co/Chicago",
+        "https://news.crunchbase.com/proust/proust-goes-tech-mor-assia-founder-iangels",
+        "https://israelwealth.com/speakers/mor-assia",
         "https://en.globes.co.il/en/article-iangels-allows-small-start-up-investments-1000917030",
-        "https://www.calcalistech.com/ctech/articles/0,7340,L-3901811,00.html",
         "https://finance.yahoo.com/news/iangels-bringing-heavyweights-bitcoin-investing-133052570.html"
       ],
       "x402Price": 9.99,
       "affiliateCode": "RN982CZZ-BNKR",
-      "status": "present"
+      "status": "present",
+      "verifiedAt": "2026-12-07"
     },
     "david-ring": {
       "type": "person",
@@ -314,14 +316,14 @@
         }
       ],
       "sources": [
-        "https://www.timesofisrael.com/israeli-founded-etoro-debuts-on-nasdaq-at-4-3-billion-valuation-in-long-awaited-ipo",
-        "https://freemalta.com/markets/company-stories/etoro",
-        "https://koalagains.com/stocks/NASDAQ/ETOR/management-team",
-        "http://www.rootdata.com/member/David%20Ring"
+        "https://www.startuphub.ai/people/david-ring",
+        "https://olam.business/etoro-group",
+        "https://research.contrary.com/company/etoro"
       ],
       "x402Price": 9.99,
       "affiliateCode": "RN982CZZ-BNKR",
-      "status": "present"
+      "status": "present",
+      "verifiedAt": "2026-12-07"
     },
     "iangels": {
       "type": "organization",
@@ -372,13 +374,14 @@
         }
       ],
       "sources": [
-        "https://www.prnewswire.com/il/news-releases/iangels-ventures-raises-55-5m-eur47m-for-first-institutional-fund-anchored-by-the-european-investment-fund-bringing-total-aum-to-over-300m-eur255m--832743975.html",
-        "https://event.iangels.co/Chicago",
-        "https://en.globes.co.il/en/article-iangels-allows-small-start-up-investments-1000917030"
+        "https://en.globes.co.il/en/article-iangels-allows-small-start-up-investments-1000917030",
+        "https://event.iangels.co/investorday",
+        "https://www.prnewswire.com/il/news-releases/iangels-ventures-raises-55-5m-eur47m-for-first-institutional-fund-anchored-by-the-european-investment-fund-bringing-total-aum-to-over-300m-eur255m--832743975.html"
       ],
       "x402Price": 9.99,
       "affiliateCode": "RN982CZZ-BNKR",
-      "status": "present"
+      "status": "present",
+      "verifiedAt": "2026-12-07"
     },
     "team8": {
       "type": "organization",
@@ -415,13 +418,14 @@
         }
       ],
       "sources": [
-        "https://team8.vc/team/ronen-assia",
-        "https://fxnewsgroup.com/forex-news/executives/etoro-co-founder-partners-in-new-team8-fintech-fund",
-        "https://www.vcsheet.com/who/ronen-assia-9f79e"
+        "https://explore.team8.vc/team/ronen-assia",
+        "https://team8.vc/team8-launches-new-fintech-venture-powerhouse-press",
+        "https://nocamels.com/2020/09/team8-fintech-venture-launch-israel"
       ],
       "x402Price": 9.99,
       "affiliateCode": "RN982CZZ-BNKR",
-      "status": "present"
+      "status": "present",
+      "verifiedAt": "2026-12-07"
     },
     "nadyr-investments": {
       "type": "organization",
@@ -458,13 +462,13 @@
         }
       ],
       "sources": [
-        "https://www.businessnews.com.au/Person/David-Assia",
-        "https://theorg.com/org/beprofit/org-chart/david-assia",
-        "https://startupintros.com/people/david-assia"
+        "https://www.prnewswire.com/il/news-releases/iangels-ventures-raises-55-5m-eur47m-for-first-institutional-fund-anchored-by-the-european-investment-fund-bringing-total-aum-to-over-300m-eur255m--832743975.html",
+        "https://event.iangels.co/investorday"
       ],
       "x402Price": 9.99,
       "affiliateCode": "RN982CZZ-BNKR",
-      "status": "present"
+      "status": "present",
+      "verifiedAt": "2026-12-07"
     },
     "riskified": {
       "type": "organization",
@@ -501,12 +505,14 @@
         }
       ],
       "sources": [
-        "https://app.dealroom.co/news/feed/riskified-appoints-etoro-co-founder-ronen-assia-to-board-of-directors",
-        "https://www.marketwatch.com/investing/stock/rskd/company-profile"
+        "https://en.wikipedia.org/wiki/Riskified",
+        "https://ir.riskified.com/static-files/7b2d3596-ead7-4cb4-af86-19a1686e8070",
+        "https://app.dealroom.co/news/feed/riskified-appoints-etoro-co-founder-ronen-assia-to-board-of-directors"
       ],
       "x402Price": 9.99,
       "affiliateCode": "RN982CZZ-BNKR",
-      "status": "present"
+      "status": "present",
+      "verifiedAt": "2026-12-07"
     },
     "magic-software": {
       "type": "organization",
@@ -555,13 +561,21 @@
         }
       ],
       "sources": [
-        "https://theorg.com/org/beprofit/org-chart/david-assia",
         "https://www.stocktitan.net/sec-filings/MGIC/6-k-magic-software-enterprises-ltd-current-report-foreign-issuer-194397af4ca0.html",
-        "https://www.timesofisrael.com/israels-matrix-to-snap-up-magic-software-in-2-1-billion-it-services-merger-deal"
+        "https://simplywall.st/stocks/us/software/nasdaq-mgic/magic-software-enterprises",
+        "https://dcfmodeling.com/blogs/history/mgic-history-mission-ownership"
       ],
       "x402Price": 9.99,
       "affiliateCode": "RN982CZZ-BNKR",
-      "status": "present"
+      "status": "present",
+      "verifiedAt": "2026-12-07"
     }
+  },
+  "verification": {
+    "date": "2026-12-07",
+    "pages": 11,
+    "http200": 11,
+    "photo": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+    "notes": "All /person/<slug> dossiers verified live; eToro tickerSymbol NASDAQ:ETOR in JSON-LD."
   }
 }

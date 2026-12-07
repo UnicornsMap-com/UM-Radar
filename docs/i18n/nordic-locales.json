@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-07",
+  "policy": "local language and local currency first; English is the canonical fallback",
+  "x_default": "en",
+  "locales": [
+    { "lang": "en", "tier": "C", "status": "fallback", "ogLocale": "en_US", "currency": "USD", "route": "/radar/:slug", "native_review": false },
+    { "lang": "nb", "tier": "A", "status": "enabled", "label": "Norsk bokmål", "ogLocale": "nb_NO", "currency": "NOK", "route": "/nb/radar/:slug", "native_review": true },
+    { "lang": "nn", "tier": "A", "status": "enabled", "label": "Norsk nynorsk", "ogLocale": "nn_NO", "currency": "NOK", "route": "/nn/radar/:slug", "native_review": true },
+    { "lang": "sv", "tier": "A", "status": "enabled", "label": "Svenska", "ogLocale": "sv_SE", "currency": "SEK", "route": "/sv/radar/:slug", "native_review": true },
+    { "lang": "da", "tier": "A", "status": "enabled", "label": "Dansk", "ogLocale": "da_DK", "currency": "DKK", "route": "/da/radar/:slug", "native_review": true },
+    { "lang": "fi", "tier": "A", "status": "enabled", "label": "Suomi", "ogLocale": "fi_FI", "currency": "EUR", "route": "/fi/radar/:slug", "native_review": true },
+    { "lang": "se", "tier": "B", "status": "review_gated", "label": "Davvisámegiella (Northern Sámi)", "ogLocale": "se_NO", "currency": "NOK", "route": "/se/radar/:slug", "native_review": "required - volunteer reviewer wanted" },
+    { "lang": "is", "tier": "B", "status": "review_gated", "label": "Íslenska", "ogLocale": "is_IS", "currency": "ISK", "route": "/is/radar/:slug", "native_review": "required" },
+    { "lang": "fo", "tier": "B", "status": "review_gated", "label": "Føroyskt", "ogLocale": "fo_FO", "currency": "DKK", "route": "/fo/radar/:slug", "native_review": "required" },
+    { "lang": "kl", "tier": "B", "status": "review_gated", "label": "Kalaallisut", "ogLocale": "kl_GL", "currency": "DKK", "route": "/kl/radar/:slug", "native_review": "required" }
+  ],
+  "qa_gate": {
+    "script": "docs/i18n/qa-nordic.sh",
+    "required_locales": ["en", "nb", "nn", "sv", "da", "fi"],
+    "checks": ["http_200", "html_lang", "x402_present", "hreflang_cluster", "native_sub_desc", "homepage_200"]
+  },
+  "commerce": {
+    "settlement_currency_by_jurisdiction": { "NO": "NOK", "SE": "SEK", "DK": "DKK", "FI": "EUR", "IS": "ISK" },
+    "alpha_feed_usd_per_month": 99,
+    "profile_listing_usdc": 5
+  }
+}

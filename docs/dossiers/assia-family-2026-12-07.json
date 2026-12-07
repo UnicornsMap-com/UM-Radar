@@ -1,0 +1,567 @@
+{
+  "schema": "um-radar-node-pack-v1",
+  "generated": "2026-12-07",
+  "project": "UnicornsMap.com $UM-Radar",
+  "subject": "Assia family + related organizations",
+  "photo": {
+    "file": "assia-family-2025-wm.jpg",
+    "depicted": "Yoni Assia, David Assia, Ronen Assia (left to right)",
+    "date": "May 2025",
+    "author": "Elad Lavi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "servedAt": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg"
+  },
+  "people": [
+    "david-assia",
+    "ronen-assia",
+    "mor-assia",
+    "david-ring"
+  ],
+  "organizations": [
+    "iangels",
+    "team8",
+    "nadyr-investments",
+    "riskified",
+    "magic-software"
+  ],
+  "nodes": {
+    "david-assia": {
+      "type": "person",
+      "slug": "david-assia",
+      "name": "David Assia",
+      "handle": "",
+      "title": "Co-founder, Magic Software (Nasdaq: MGIC, 1991-2026) | Chairman, iAngels | Nadyr Investments family office",
+      "desc": "Israeli software pioneer and angel investor. Co-founded Magic Software, the first Israeli software company listed on Nasdaq (MGIC, 1991), and led it as chairman or CEO until 2007. Runs Nadyr Investments, the family's privately held investment company, was executive chairman of eToro, and chairs iAngels, the Tel Aviv venture platform he co-founded in January 2014 with Mor Assia and Shelly Hod Moyal. Father of eToro co-founders Yoni and Ronen Assia, and father-in-law of iAngels co-CEO Mor Assia (Globes). Magic Software left Nasdaq and the TASE on 24 February 2026 after its merger into Matrix IT. Family photo, May 2025: Yoni, David and Ronen Assia, left to right — Elad Lavi, CC BY-SA 4.0.",
+      "img": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+      "heroCaption": "David Assia (centre) with sons Yoni and Ronen — May 2025. Photo: Elad Lavi, CC BY-SA 4.0. Mapped by UnicornsMap.com $UM-Radar.",
+      "city": "Tel Aviv, Israel",
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "currencies": [
+        "ILS",
+        "USD",
+        "EUR",
+        "GBP"
+      ],
+      "languages": [
+        "en",
+        "he",
+        "ar",
+        "ru"
+      ],
+      "gallery": [
+        {
+          "src": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+          "alt": "Yoni, David and Ronen Assia, left to right, May 2025",
+          "caption": "The Assia family, May 2025 — left to right Yoni, David and Ronen. Photo: Elad Lavi, CC BY-SA 4.0."
+        }
+      ],
+      "connections": [
+        {
+          "name": "Yoni Assia",
+          "slug": "yoni-assia",
+          "relation": "Son — eToro co-founder & CEO (Nasdaq: ETOR)",
+          "type": "person"
+        },
+        {
+          "name": "Ronen Assia",
+          "slug": "ronen-assia",
+          "relation": "Son — eToro co-founder & executive director, Team8 Fintech managing partner",
+          "type": "person"
+        },
+        {
+          "name": "Mor Assia",
+          "slug": "mor-assia",
+          "relation": "Daughter-in-law — iAngels co-founder & co-CEO, married to Yoni",
+          "type": "person"
+        },
+        {
+          "name": "Magic Software",
+          "slug": "magic-software",
+          "relation": "Co-founder; chairman or CEO until 2007",
+          "type": "org"
+        },
+        {
+          "name": "iAngels",
+          "slug": "iangels",
+          "relation": "Chairman; co-founded January 2014 with Mor Assia and Shelly Hod Moyal",
+          "type": "org"
+        },
+        {
+          "name": "Nadyr Investments",
+          "slug": "nadyr-investments",
+          "relation": "Runs the family's privately held investment company",
+          "type": "org"
+        },
+        {
+          "name": "eToro",
+          "slug": "etoro",
+          "relation": "Former executive chairman",
+          "type": "org"
+        }
+      ],
+      "sources": [
+        "https://www.businessnews.com.au/Person/David-Assia",
+        "https://theorg.com/org/beprofit/org-chart/david-assia",
+        "https://www.prnewswire.com/il/news-releases/iangels-ventures-raises-55-5m-eur47m-for-first-institutional-fund-anchored-by-the-european-investment-fund-bringing-total-aum-to-over-300m-eur255m--832743975.html",
+        "https://startupintros.com/people/david-assia",
+        "https://en.globes.co.il/en/article-iangels-allows-small-start-up-investments-1000917030"
+      ],
+      "x402Price": 9.99,
+      "affiliateCode": "RN982CZZ-BNKR",
+      "status": "present"
+    },
+    "ronen-assia": {
+      "type": "person",
+      "slug": "ronen-assia",
+      "name": "Ronen Assia",
+      "handle": "",
+      "title": "Co-Founder & Executive Director, eToro (Nasdaq: ETOR) | Managing Partner, Team8 Fintech | Director, Riskified (NYSE: RSKD)",
+      "desc": "Co-founded eToro in 2007 with his brother Yoni Assia and David Ring, served as Chief Product Officer until 2020, and has been a board member and non-executive director since January 2020. Managing Partner of Team8 Fintech since 2020 and an independent director of Riskified (NYSE: RSKD) effective 25 June 2026 (Dealroom / Business Wire). Studied industrial design at Bezalel and product design at the Royal College of Art. Son of David Assia and brother of Yoni Assia; the family photo shows Ronen on the right.",
+      "img": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+      "heroCaption": "Ronen Assia (right) with father David and brother Yoni — May 2025. Photo: Elad Lavi, CC BY-SA 4.0. Mapped by UnicornsMap.com $UM-Radar.",
+      "city": "Tel Aviv, Israel",
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "currencies": [
+        "ILS",
+        "USD",
+        "EUR",
+        "GBP"
+      ],
+      "languages": [
+        "en",
+        "he",
+        "ar",
+        "ru"
+      ],
+      "gallery": [
+        {
+          "src": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+          "alt": "Yoni, David and Ronen Assia, left to right, May 2025",
+          "caption": "The Assia family, May 2025 — left to right Yoni, David and Ronen. Photo: Elad Lavi, CC BY-SA 4.0."
+        }
+      ],
+      "connections": [
+        {
+          "name": "Yoni Assia",
+          "slug": "yoni-assia",
+          "relation": "Brother — eToro co-founder & CEO",
+          "type": "person"
+        },
+        {
+          "name": "David Assia",
+          "slug": "david-assia",
+          "relation": "Father — Magic Software co-founder, iAngels chairman",
+          "type": "person"
+        },
+        {
+          "name": "Mor Assia",
+          "slug": "mor-assia",
+          "relation": "Sister-in-law — iAngels co-founder & co-CEO, married to Yoni",
+          "type": "person"
+        },
+        {
+          "name": "David Ring",
+          "slug": "david-ring",
+          "relation": "eToro co-founder (2007)",
+          "type": "person"
+        },
+        {
+          "name": "eToro",
+          "slug": "etoro",
+          "relation": "Co-founder, former CPO, board member and executive director",
+          "type": "org"
+        },
+        {
+          "name": "Team8",
+          "slug": "team8",
+          "relation": "Managing Partner, Team8 Fintech",
+          "type": "org"
+        },
+        {
+          "name": "Riskified",
+          "slug": "riskified",
+          "relation": "Independent board director from 25 June 2026",
+          "type": "org"
+        }
+      ],
+      "sources": [
+        "https://team8.vc/team/ronen-assia",
+        "https://fxnewsgroup.com/forex-news/executives/etoro-co-founder-partners-in-new-team8-fintech-fund",
+        "https://app.dealroom.co/news/feed/riskified-appoints-etoro-co-founder-ronen-assia-to-board-of-directors",
+        "https://www.timesofisrael.com/israeli-founded-etoro-debuts-on-nasdaq-at-4-3-billion-valuation-in-long-awaited-ipo"
+      ],
+      "x402Price": 9.99,
+      "affiliateCode": "RN982CZZ-BNKR",
+      "status": "present"
+    },
+    "mor-assia": {
+      "type": "person",
+      "slug": "mor-assia",
+      "name": "Mor Assia",
+      "handle": "",
+      "title": "Founding Partner & Co-CEO, iAngels | General Partner, iNgenuity Fund",
+      "desc": "Co-founded iAngels in January 2014 with Shelly Hod Moyal, with David Assia as chairman; iAngels is a Tel Aviv venture firm and investment platform whose first institutional fund closed $55.5M in 2021 anchored by a $25M European Investment Fund commitment, taking AUM above $300M (PRNewswire). Graduate of the IDF's 8200 intelligence unit; she leads iAngels' investment committee, deal screening, due diligence and portfolio management (iAngels). Married to eToro CEO Yoni Assia (Globes, Calcalist) and therefore David Assia's daughter-in-law. The family photo shows her husband Yoni with David and Ronen.",
+      "img": "",
+      "city": "Tel Aviv, Israel",
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "currencies": [
+        "ILS",
+        "USD",
+        "EUR"
+      ],
+      "languages": [
+        "en",
+        "he"
+      ],
+      "gallery": [
+        {
+          "src": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+          "alt": "Yoni, David and Ronen Assia, left to right, May 2025",
+          "caption": "The Assia family, May 2025 — Yoni, David and Ronen (left to right). Mor Assia is married to Yoni. Photo: Elad Lavi, CC BY-SA 4.0."
+        }
+      ],
+      "connections": [
+        {
+          "name": "Yoni Assia",
+          "slug": "yoni-assia",
+          "relation": "Husband — eToro co-founder & CEO",
+          "type": "person"
+        },
+        {
+          "name": "David Assia",
+          "slug": "david-assia",
+          "relation": "Father-in-law — iAngels chairman and co-founder",
+          "type": "person"
+        },
+        {
+          "name": "Ronen Assia",
+          "slug": "ronen-assia",
+          "relation": "Brother-in-law — eToro co-founder, Team8 Fintech",
+          "type": "person"
+        },
+        {
+          "name": "iAngels",
+          "slug": "iangels",
+          "relation": "Co-founder, Co-CEO and General Partner of the iNgenuity Fund",
+          "type": "org"
+        }
+      ],
+      "sources": [
+        "https://www.prnewswire.com/il/news-releases/iangels-ventures-raises-55-5m-eur47m-for-first-institutional-fund-anchored-by-the-european-investment-fund-bringing-total-aum-to-over-300m-eur255m--832743975.html",
+        "https://event.iangels.co/Chicago",
+        "https://en.globes.co.il/en/article-iangels-allows-small-start-up-investments-1000917030",
+        "https://www.calcalistech.com/ctech/articles/0,7340,L-3901811,00.html",
+        "https://finance.yahoo.com/news/iangels-bringing-heavyweights-bitcoin-investing-133052570.html"
+      ],
+      "x402Price": 9.99,
+      "affiliateCode": "RN982CZZ-BNKR",
+      "status": "present"
+    },
+    "david-ring": {
+      "type": "person",
+      "slug": "david-ring",
+      "name": "David Ring",
+      "handle": "",
+      "title": "Co-Founder, eToro | Co-Founder, Colu | CTO, IMGN Media",
+      "desc": "Co-founded eToro in 2007 with Yoni and Ronen Assia (Times of Israel; Yahoo Finance). Also co-founded Colu and IMGN Media, worked earlier in R&D at 888.com, and is an angel investor and chairman of the MIT Enterprise Forum in Israel. BSc in electronics from the Technion. Co-founder of eToro with the Assia brothers — no family relation is asserted; he is mapped here because the eToro founding graph runs through the family.",
+      "img": "",
+      "city": "Tel Aviv, Israel",
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "currencies": [
+        "ILS",
+        "USD"
+      ],
+      "languages": [
+        "en",
+        "he"
+      ],
+      "gallery": [
+        {
+          "src": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+          "alt": "Yoni, David and Ronen Assia, left to right, May 2025",
+          "caption": "The Assia family, May 2025 — Yoni, David and Ronen (left to right). Ring is not depicted. Photo: Elad Lavi, CC BY-SA 4.0."
+        }
+      ],
+      "connections": [
+        {
+          "name": "Yoni Assia",
+          "slug": "yoni-assia",
+          "relation": "eToro co-founder (2007)",
+          "type": "person"
+        },
+        {
+          "name": "Ronen Assia",
+          "slug": "ronen-assia",
+          "relation": "eToro co-founder (2007)",
+          "type": "person"
+        },
+        {
+          "name": "eToro",
+          "slug": "etoro",
+          "relation": "Co-founder",
+          "type": "org"
+        },
+        {
+          "name": "Colu",
+          "slug": "colu",
+          "relation": "Co-founder",
+          "type": "org"
+        }
+      ],
+      "sources": [
+        "https://www.timesofisrael.com/israeli-founded-etoro-debuts-on-nasdaq-at-4-3-billion-valuation-in-long-awaited-ipo",
+        "https://freemalta.com/markets/company-stories/etoro",
+        "https://koalagains.com/stocks/NASDAQ/ETOR/management-team",
+        "http://www.rootdata.com/member/David%20Ring"
+      ],
+      "x402Price": 9.99,
+      "affiliateCode": "RN982CZZ-BNKR",
+      "status": "present"
+    },
+    "iangels": {
+      "type": "organization",
+      "slug": "iangels",
+      "name": "iAngels",
+      "handle": "@iAngels",
+      "title": "Venture capital & investment platform — Tel Aviv, Israel (founded 2014)",
+      "desc": "Tel Aviv venture capital firm and investment platform founded in January 2014 by Shelly Hod Moyal, Mor Assia and David Assia. Co-CEOs Mor Assia and Shelly Hod Moyal; David Assia chairman. Invests in Israeli startups across enterprise software, fintech, cyber and frontier tech for accredited investors worldwide, with a 20,000-member network; iAngels Ventures' first institutional fund closed $55.5M in 2021 anchored by the European Investment Fund, taking AUM above $300M. HQ: 18 Rothschild Blvd, Tel Aviv (SEC filing address). The family photo shows the Assia family, May 2025.",
+      "img": "",
+      "heroCaption": "iAngels — Tel Aviv venture capital and investment platform, founded 2014. Mapped by UnicornsMap.com $UM-Radar.",
+      "city": "Tel Aviv, Israel",
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "currencies": [
+        "ILS",
+        "USD",
+        "EUR"
+      ],
+      "languages": [
+        "en",
+        "he"
+      ],
+      "gallery": [
+        {
+          "src": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+          "alt": "Yoni, David and Ronen Assia, left to right, May 2025",
+          "caption": "The Assia family, May 2025 — Yoni, David and Ronen (left to right). David Assia chairs iAngels; Mor Assia co-founded and co-leads it. Photo: Elad Lavi, CC BY-SA 4.0."
+        }
+      ],
+      "connections": [
+        {
+          "name": "Mor Assia",
+          "slug": "mor-assia",
+          "relation": "Co-founder, Co-CEO",
+          "type": "person"
+        },
+        {
+          "name": "David Assia",
+          "slug": "david-assia",
+          "relation": "Co-founder, Chairman",
+          "type": "person"
+        },
+        {
+          "name": "Yoni Assia",
+          "slug": "yoni-assia",
+          "relation": "Investor-network link — husband of co-CEO Mor Assia and speaker at the iAngels Investor Day",
+          "type": "person"
+        }
+      ],
+      "sources": [
+        "https://www.prnewswire.com/il/news-releases/iangels-ventures-raises-55-5m-eur47m-for-first-institutional-fund-anchored-by-the-european-investment-fund-bringing-total-aum-to-over-300m-eur255m--832743975.html",
+        "https://event.iangels.co/Chicago",
+        "https://en.globes.co.il/en/article-iangels-allows-small-start-up-investments-1000917030"
+      ],
+      "x402Price": 9.99,
+      "affiliateCode": "RN982CZZ-BNKR",
+      "status": "present"
+    },
+    "team8": {
+      "type": "organization",
+      "slug": "team8",
+      "name": "Team8",
+      "handle": "@Team8VC",
+      "title": "Venture group — Tel Aviv & New York (founded 2014)",
+      "desc": "Israeli company-building venture group founded in 2014 by former leaders of Unit 8200, combining a venture-creation foundry with VC funds across cybersecurity, fintech, software infrastructure, AI and digital health. Backed by global corporates including Microsoft, Walmart, Cisco, Barclays and Moody's (FX News Group). Ronen Assia is Managing Partner of Team8 Fintech, the practice led by Rakefet Russak-Aminoach; the group operates from Tel Aviv and New York.",
+      "img": "",
+      "city": "Tel Aviv, Israel",
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "currencies": [
+        "ILS",
+        "USD"
+      ],
+      "languages": [
+        "en",
+        "he"
+      ],
+      "gallery": [
+        {
+          "src": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+          "alt": "Yoni, David and Ronen Assia, left to right, May 2025",
+          "caption": "The Assia family, May 2025 — Yoni, David and Ronen (left to right). Ronen Assia is Managing Partner of Team8 Fintech. Photo: Elad Lavi, CC BY-SA 4.0."
+        }
+      ],
+      "connections": [
+        {
+          "name": "Ronen Assia",
+          "slug": "ronen-assia",
+          "relation": "Managing Partner, Team8 Fintech",
+          "type": "person"
+        }
+      ],
+      "sources": [
+        "https://team8.vc/team/ronen-assia",
+        "https://fxnewsgroup.com/forex-news/executives/etoro-co-founder-partners-in-new-team8-fintech-fund",
+        "https://www.vcsheet.com/who/ronen-assia-9f79e"
+      ],
+      "x402Price": 9.99,
+      "affiliateCode": "RN982CZZ-BNKR",
+      "status": "present"
+    },
+    "nadyr-investments": {
+      "type": "organization",
+      "slug": "nadyr-investments",
+      "name": "Nadyr Investments",
+      "handle": "",
+      "title": "Family investment office — Israel",
+      "desc": "Privately held investment company of the Assia family, run by David Assia (owner since 2007 per TheOrg). Described as a foundational eToro investor, with David Assia as eToro's former chairman (Startup Intros; Business News). No public street address — mapped at the Tel Aviv financial hub as a city-level pin, not a street address.",
+      "img": "",
+      "city": "Tel Aviv, Israel",
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "currencies": [
+        "ILS",
+        "USD"
+      ],
+      "languages": [
+        "en",
+        "he"
+      ],
+      "gallery": [
+        {
+          "src": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+          "alt": "Yoni, David and Ronen Assia, left to right, May 2025",
+          "caption": "The Assia family, May 2025 — Yoni, David and Ronen (left to right). David Assia runs Nadyr Investments. Photo: Elad Lavi, CC BY-SA 4.0."
+        }
+      ],
+      "connections": [
+        {
+          "name": "David Assia",
+          "slug": "david-assia",
+          "relation": "Runs the family investment office",
+          "type": "person"
+        }
+      ],
+      "sources": [
+        "https://www.businessnews.com.au/Person/David-Assia",
+        "https://theorg.com/org/beprofit/org-chart/david-assia",
+        "https://startupintros.com/people/david-assia"
+      ],
+      "x402Price": 9.99,
+      "affiliateCode": "RN982CZZ-BNKR",
+      "status": "present"
+    },
+    "riskified": {
+      "type": "organization",
+      "slug": "riskified",
+      "name": "Riskified",
+      "handle": "@Riskified",
+      "title": "E-commerce fraud & risk intelligence — NYSE: RSKD — Tel Aviv, Israel",
+      "desc": "Israeli fraud-prevention platform founded in 2012 by Eido Gal and Assaf Feldman; listed on the NYSE in July 2021. Headquartered at Europe House, Sderot Sha'ul HaMelech 37, Tel Aviv. Ronen Assia, eToro co-founder and Team8 Fintech managing partner, joined its board as an independent director effective 25 June 2026 (Dealroom / Business Wire); the board then had nine directors, seven of them independent.",
+      "img": "",
+      "city": "Tel Aviv, Israel",
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "currencies": [
+        "ILS",
+        "USD"
+      ],
+      "languages": [
+        "en",
+        "he"
+      ],
+      "gallery": [
+        {
+          "src": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+          "alt": "Yoni, David and Ronen Assia, left to right, May 2025",
+          "caption": "The Assia family, May 2025 — Yoni, David and Ronen (left to right). Ronen Assia joined Riskified's board on 25 June 2026. Photo: Elad Lavi, CC BY-SA 4.0."
+        }
+      ],
+      "connections": [
+        {
+          "name": "Ronen Assia",
+          "slug": "ronen-assia",
+          "relation": "Independent board director from 25 June 2026",
+          "type": "person"
+        }
+      ],
+      "sources": [
+        "https://app.dealroom.co/news/feed/riskified-appoints-etoro-co-founder-ronen-assia-to-board-of-directors",
+        "https://www.marketwatch.com/investing/stock/rskd/company-profile"
+      ],
+      "x402Price": 9.99,
+      "affiliateCode": "RN982CZZ-BNKR",
+      "status": "present"
+    },
+    "magic-software": {
+      "type": "organization",
+      "slug": "magic-software",
+      "name": "Magic Software Enterprises",
+      "handle": "",
+      "title": "Enterprise software — Nasdaq: MGIC (1991-2026) — now private under Matrix IT",
+      "desc": "Israeli enterprise software and integration company co-founded by David Assia, who served as chairman or CEO until 2007. First Israeli software company listed on Nasdaq (MGIC, 1991); also traded on the TASE. Formula Systems held 46.71% as of April 2025 (SEC 20-F). Merged into Matrix IT and was delisted from Nasdaq and the TASE on 24 February 2026, becoming a private wholly owned subsidiary (SEC 6-K). Ticker MGIC is historical.",
+      "img": "",
+      "city": "Tel Aviv, Israel",
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "currencies": [
+        "ILS",
+        "USD"
+      ],
+      "languages": [
+        "en",
+        "he"
+      ],
+      "gallery": [
+        {
+          "src": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+          "alt": "Yoni, David and Ronen Assia, left to right, May 2025",
+          "caption": "The Assia family, May 2025 — Yoni, David and Ronen (left to right). David Assia co-founded Magic Software. Photo: Elad Lavi, CC BY-SA 4.0."
+        }
+      ],
+      "connections": [
+        {
+          "name": "David Assia",
+          "slug": "david-assia",
+          "relation": "Co-founder; chairman or CEO until 2007",
+          "type": "person"
+        },
+        {
+          "name": "Yoni Assia",
+          "slug": "yoni-assia",
+          "relation": "Son of the co-founder",
+          "type": "person"
+        },
+        {
+          "name": "Ronen Assia",
+          "slug": "ronen-assia",
+          "relation": "Son of the co-founder",
+          "type": "person"
+        }
+      ],
+      "sources": [
+        "https://theorg.com/org/beprofit/org-chart/david-assia",
+        "https://www.stocktitan.net/sec-filings/MGIC/6-k-magic-software-enterprises-ltd-current-report-foreign-issuer-194397af4ca0.html",
+        "https://www.timesofisrael.com/israels-matrix-to-snap-up-magic-software-in-2-1-billion-it-services-merger-deal"
+      ],
+      "x402Price": 9.99,
+      "affiliateCode": "RN982CZZ-BNKR",
+      "status": "present"
+    }
+  }
+}

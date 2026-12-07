@@ -1,37 +1,75 @@
 {
-  "schema": "um-radar-node-pack-v2",
-  "generated": "2026-12-07",
-  "project": "UnicornsMap.com $UM-Radar",
-  "subject": "Assia family + related organizations",
+  "generated": "2026-12-07T06:21:23.927Z",
+  "source": "UnicornsMap.com $UM-Radar live node API (https://unicornsmap.com/api/radar/<slug>.json)",
+  "pages": {
+    "yoni-assia": {
+      "en": "https://unicornsmap.com/person/yoni-assia",
+      "radar": "https://unicornsmap.com/radar/yoni-assia",
+      "json": "https://unicornsmap.com/api/radar/yoni-assia.json"
+    },
+    "david-assia": {
+      "en": "https://unicornsmap.com/person/david-assia",
+      "radar": "https://unicornsmap.com/radar/david-assia",
+      "json": "https://unicornsmap.com/api/radar/david-assia.json"
+    },
+    "ronen-assia": {
+      "en": "https://unicornsmap.com/person/ronen-assia",
+      "radar": "https://unicornsmap.com/radar/ronen-assia",
+      "json": "https://unicornsmap.com/api/radar/ronen-assia.json"
+    },
+    "mor-assia": {
+      "en": "https://unicornsmap.com/person/mor-assia",
+      "radar": "https://unicornsmap.com/radar/mor-assia",
+      "json": "https://unicornsmap.com/api/radar/mor-assia.json"
+    },
+    "david-ring": {
+      "en": "https://unicornsmap.com/person/david-ring",
+      "radar": "https://unicornsmap.com/radar/david-ring",
+      "json": "https://unicornsmap.com/api/radar/david-ring.json"
+    },
+    "etoro": {
+      "en": "https://unicornsmap.com/person/etoro",
+      "radar": "https://unicornsmap.com/radar/etoro",
+      "json": "https://unicornsmap.com/api/radar/etoro.json"
+    },
+    "iangels": {
+      "en": "https://unicornsmap.com/person/iangels",
+      "radar": "https://unicornsmap.com/radar/iangels",
+      "json": "https://unicornsmap.com/api/radar/iangels.json"
+    },
+    "team8": {
+      "en": "https://unicornsmap.com/person/team8",
+      "radar": "https://unicornsmap.com/radar/team8",
+      "json": "https://unicornsmap.com/api/radar/team8.json"
+    },
+    "nadyr-investments": {
+      "en": "https://unicornsmap.com/person/nadyr-investments",
+      "radar": "https://unicornsmap.com/radar/nadyr-investments",
+      "json": "https://unicornsmap.com/api/radar/nadyr-investments.json"
+    },
+    "riskified": {
+      "en": "https://unicornsmap.com/person/riskified",
+      "radar": "https://unicornsmap.com/radar/riskified",
+      "json": "https://unicornsmap.com/api/radar/riskified.json"
+    },
+    "magic-software": {
+      "en": "https://unicornsmap.com/person/magic-software",
+      "radar": "https://unicornsmap.com/radar/magic-software",
+      "json": "https://unicornsmap.com/api/radar/magic-software.json"
+    }
+  },
   "photo": {
     "file": "assia-family-2025-wm.jpg",
-    "depicted": "Yoni Assia, David Assia, Ronen Assia (left to right)",
-    "date": "May 2025",
-    "author": "Elad Lavi",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "servedAt": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg"
+    "caption": "The Assia family, May 2025 - Yoni, David and Ronen Assia (left to right)",
+    "credit": "Elad Lavi, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+    "commons": "https://commons.wikimedia.org/wiki/File:Yoni_David_and_Ronen_Assia.jpg",
+    "served": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg"
   },
-  "people": [
-    "yoni-assia",
-    "david-assia",
-    "ronen-assia",
-    "mor-assia",
-    "david-ring"
-  ],
-  "organizations": [
-    "etoro",
-    "iangels",
-    "team8",
-    "nadyr-investments",
-    "riskified",
-    "magic-software"
-  ],
   "nodes": {
     "yoni-assia": {
       "schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://unicornsmap.com/api/radar/yoni-assia.json",
-      "generated": "2026-12-07T06:16:54.478Z",
+      "generated": "2026-12-07T06:21:23.417Z",
       "lang": "en",
       "ccy": "USD",
       "entity": {
@@ -418,7 +456,7 @@
     "david-assia": {
       "schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://unicornsmap.com/api/radar/david-assia.json",
-      "generated": "2026-12-07T06:16:54.035Z",
+      "generated": "2026-12-07T06:21:23.474Z",
       "lang": "en",
       "ccy": "USD",
       "entity": {
@@ -685,7 +723,7 @@
     "ronen-assia": {
       "schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://unicornsmap.com/api/radar/ronen-assia.json",
-      "generated": "2026-12-07T06:16:54.142Z",
+      "generated": "2026-12-07T06:21:23.519Z",
       "lang": "en",
       "ccy": "USD",
       "entity": {
@@ -954,7 +992,7 @@
     "mor-assia": {
       "schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://unicornsmap.com/api/radar/mor-assia.json",
-      "generated": "2026-12-07T06:16:54.278Z",
+      "generated": "2026-12-07T06:21:23.544Z",
       "lang": "en",
       "ccy": "USD",
       "entity": {
@@ -1186,7 +1224,7 @@
     "david-ring": {
       "schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://unicornsmap.com/api/radar/david-ring.json",
-      "generated": "2026-12-07T06:16:54.384Z",
+      "generated": "2026-12-07T06:21:23.580Z",
       "lang": "en",
       "ccy": "USD",
       "entity": {
@@ -1219,7 +1257,13 @@
         "img": "",
         "heroImg": "",
         "heroCaption": "",
-        "gallery": [],
+        "gallery": [
+          {
+            "src": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+            "alt": "Yoni, David and Ronen Assia, left to right, May 2025",
+            "caption": "The Assia family, May 2025 — Yoni, David and Ronen (left to right). Ring is not depicted. Photo: Elad Lavi, CC BY-SA 4.0."
+          }
+        ],
         "ogImg": null,
         "cashtags": [],
         "groupPhoto": "",
@@ -1368,8 +1412,16 @@
         }
       },
       "quotes": [],
-      "gallery": [],
-      "imgs": [],
+      "gallery": [
+        {
+          "src": "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg",
+          "alt": "Yoni, David and Ronen Assia, left to right, May 2025",
+          "caption": "The Assia family, May 2025 — Yoni, David and Ronen (left to right). Ring is not depicted. Photo: Elad Lavi, CC BY-SA 4.0."
+        }
+      ],
+      "imgs": [
+        "https://unicornsmap.com/images/people/assia-family/assia-family-2025-wm.jpg"
+      ],
       "heroCaption": "",
       "groupPhoto": "",
       "groupPhotoCaption": "",
@@ -1401,7 +1453,7 @@
     "etoro": {
       "schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://unicornsmap.com/api/radar/etoro.json",
-      "generated": "2026-12-07T06:16:54.579Z",
+      "generated": "2026-12-07T06:21:23.781Z",
       "lang": "en",
       "ccy": "USD",
       "entity": {
@@ -1604,7 +1656,7 @@
     "iangels": {
       "schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://unicornsmap.com/api/radar/iangels.json",
-      "generated": "2026-12-07T06:16:54.725Z",
+      "generated": "2026-12-07T06:21:23.806Z",
       "lang": "en",
       "ccy": "USD",
       "entity": {
@@ -1757,7 +1809,7 @@
     "team8": {
       "schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://unicornsmap.com/api/radar/team8.json",
-      "generated": "2026-12-07T06:16:54.846Z",
+      "generated": "2026-12-07T06:21:23.839Z",
       "lang": "en",
       "ccy": "USD",
       "entity": {
@@ -1889,7 +1941,7 @@
     "nadyr-investments": {
       "schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://unicornsmap.com/api/radar/nadyr-investments.json",
-      "generated": "2026-12-07T06:16:54.967Z",
+      "generated": "2026-12-07T06:21:23.858Z",
       "lang": "en",
       "ccy": "USD",
       "entity": {
@@ -2019,7 +2071,7 @@
     "riskified": {
       "schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://unicornsmap.com/api/radar/riskified.json",
-      "generated": "2026-12-07T06:16:55.084Z",
+      "generated": "2026-12-07T06:21:23.901Z",
       "lang": "en",
       "ccy": "USD",
       "entity": {
@@ -2151,7 +2203,7 @@
     "magic-software": {
       "schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://unicornsmap.com/api/radar/magic-software.json",
-      "generated": "2026-12-07T06:16:55.179Z",
+      "generated": "2026-12-07T06:21:23.919Z",
       "lang": "en",
       "ccy": "USD",
       "entity": {
@@ -2300,10 +2352,5 @@
         "header": "x402-payment"
       }
     }
-  },
-  "endpoints": {
-    "node": "https://unicornsmap.com/api/radar/<slug>.json",
-    "page": "https://unicornsmap.com/person/<slug>",
-    "radar": "https://unicornsmap.com/radar/<slug>"
   }
 }

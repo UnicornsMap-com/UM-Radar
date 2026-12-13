@@ -3,6 +3,7 @@
 Node pack for the Assia family mapping on UnicornsMap.com $UM-Radar.
 
 - `assia-family-2026-12-07.json` - the live public node API for 11 entities: David Assia, Ronen Assia, Mor Assia, Yoni Assia, David Ring, eToro (Nasdaq: ETOR), iAngels, Team8, Nadyr Investments, Riskified (NYSE: RSKD), Magic Software. Each node carries its per-node `sources` array (every fact verified against the cited source), relations graph, gallery and geojson.
+- `assia-family-2026-12-13.md` - consolidated verified OSINT dossier (people, orgs, corrections, mapping notes, machine-readable appendix) for the same family cluster; source-checked 2026-12-13.
 - `assia-family-2025-wm.jpg` - family photo, May 2025 (Yoni, David and Ronen Assia, left to right), watermarked `$UM-Radar | UnicornsMap.com | @alexdolbun`.
 
 Photo credit: Elad Lavi, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). The photo is redistributed under the same license.
